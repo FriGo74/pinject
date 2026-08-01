@@ -15,7 +15,7 @@ limitations under the License.
 
 
 import inspect
-import mock
+from unittest import mock
 import sys
 import unittest
 

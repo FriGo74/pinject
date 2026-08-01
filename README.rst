@@ -2,14 +2,25 @@
  Pinject
 =========
 
+.. image:: https://github.com/FriGo74/pinject/actions/workflows/ci.yml/badge.svg
+    :target: https://github.com/FriGo74/pinject/actions/workflows/ci.yml
 .. image:: https://badge.fury.io/py/pinject.svg
     :target: https://pypi.org/project/pinject/
-.. image:: https://github.com/google/pinject/workflows/PyPI/badge.svg
-    :target: https://github.com/google/pinject/actions?query=workflow%3APyPI
 .. image:: https://pepy.tech/badge/pinject
     :target: https://pepy.tech/badge/pinject
 .. image:: https://pepy.tech/badge/pinject/month
     :target: https://pepy.tech/badge/pinject
+
+.. note::
+
+   **Community-maintained fork.** This is a fork of the original
+   `google/pinject <https://github.com/google/pinject>`_ (archived,
+   unmaintained since 2021). The fork preserves the original Apache-2.0
+   license and authorship and modernizes it for current Python (3.8-3.13):
+   the ``six`` dependency is removed, the test suite is ported off the removed
+   ``mock`` backport and ``assertRegexpMatches`` alias (both gone in Python
+   3.12), and packaging moves to ``pyproject.toml``. The public API is
+   unchanged.
 
 Pinject is a dependency injection library for python.
 

@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pinject"
+dynamic = ["version"]
+description = "A pythonic dependency injection library (community-maintained fork)."
+readme = "README.rst"
+requires-python = ">=3.8"
+license = { file = "LICENSE" }
+keywords = ["dependency injection", "di", "inversion of control"]
+authors = [{ name = "Kurt Steinkraus", email = "kurt@steinkraus.us" }]
+maintainers = [{ name = "FriGo74" }]
+dependencies = ["decorator>=4.3.0"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/FriGo74/pinject"
+"Original project" = "https://github.com/google/pinject"
+
+[tool.setuptools]
+packages = ["pinject"]
+
+[tool.setuptools.dynamic]
+version = { attr = "pinject.version.VERSION" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

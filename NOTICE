@@ -1,0 +1,13 @@
+pinject -- a pythonic dependency injection library
+Copyright 2013 Google Inc.
+Original author: Kurt Steinkraus <kurt@steinkraus.us>
+Licensed under the Apache License, Version 2.0.
+
+This repository is a community-maintained fork of the original project at
+https://github.com/google/pinject, which was archived and has been
+unmaintained since 2021. The fork preserves the original Apache-2.0 license
+and authorship, and modernizes the project for current Python (3.8-3.13):
+it removes the `six` compatibility dependency, ports the test suite off the
+removed `mock` backport and the removed `assertRegexpMatches` alias, and moves
+packaging to `pyproject.toml`. All original copyright remains with Google Inc.;
+fork maintenance by FriGo74.

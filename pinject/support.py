@@ -14,21 +14,14 @@ limitations under the License.
 """
 
 
-import six
+import collections.abc as collections_abc
 import inspect
 
 from . import errors
 
-# To be removed once this fix is included in six
-# https://github.com/benjaminp/six/issues/155
-try:
-    import collections.abc as collections_abc
-except ImportError:  # python <3.3
-    import collections as collections_abc
-
 
 def items(dict_instance):
-    return six.iteritems(dict_instance)
+    return dict_instance.items()
 
 
 def is_sequence(arg_value):
@@ -36,21 +29,16 @@ def is_sequence(arg_value):
 
 
 def is_string(arg_value):
-    return isinstance(arg_value, six.string_types)
+    return isinstance(arg_value, str)
 
 
 def is_constructor_defined(cls):
-    if six.PY3:
-        return inspect.isfunction(cls.__init__)
-    return inspect.ismethod(cls.__init__)
+    return inspect.isfunction(cls.__init__)
 
 
 def get_method_args(fn):
-    if six.PY3:
-        spec = inspect.getfullargspec(fn)
-        return spec.args, spec.varargs, spec.varkw, spec.defaults
-    arg_names, varargs, keywords, defaults = inspect.getargspec(fn)
-    return arg_names, varargs, keywords, defaults
+    spec = inspect.getfullargspec(fn)
+    return spec.args, spec.varargs, spec.varkw, spec.defaults
 
 
 def verify_callable(fn, arg_name):

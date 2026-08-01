@@ -106,3 +106,8 @@ venv.bak/
 .mypy_cache/
 t.*
 .*swp
+
+# Virtual environments
+.venv
+.venv*
+.pytest_cache/
